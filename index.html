@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>teamLab Japan</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true"></div>
+        <div>
+          <h1 class="brand-title">teamLab Japan</h1>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#borderless" class="nav-link">Borderless</a>
+        <a href="#planets" class="nav-link">Planets</a>
+        <a href="#botanical" class="nav-link">Botanical</a>
+        <a href="#tickets" class="nav-link">Tickets</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-ghost" id="glowToggle" type="button" aria-pressed="false">
+          <span class="dot" aria-hidden="true"></span>
+          Glow mode
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h2 class="hero-title">Step inside living, moving art.</h2>
+          <p class="hero-lede">
+            teamLab’s exhibitions are designed like ecosystems: artworks respond to presence, drift across boundaries,
+            and reshape the way you navigate space. Explore Tokyo and Osaka through three signature experiences
+            each with its own mood, scale, and sensory language.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#borderless">Start exploring</a>
+            <a class="btn btn-ghost" href="#tickets">Compare tickets</a>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="orb"></div>
+          <div class="orb orb-2"></div>
+          <div class="orb orb-3"></div>
+          <div class="glass-panel">
+            <p class="kicker">Pick your experience</p>
+            <div class="mini-grid">
+              <div class="mini-card">
+                <p class="mini-title">Borderless</p>
+                <p class="mini-sub">Wander without a map</p>
+              </div>
+              <div class="mini-card">
+                <p class="mini-title">Planets</p>
+                <p class="mini-sub">Walk through water</p>
+              </div>
+              <div class="mini-card">
+                <p class="mini-title">Botanical</p>
+                <p class="mini-sub">Night garden museum</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="strip">
+      <div class="container">
+        <div class="strip-row">
+          <div class="strip-card">
+            <h3 class="strip-title">Limitless Art</h3>
+            <p class="strip-text">Step inside Art that flows across rooms, overlaps, and evolves continuously.</p>
+          </div>
+          <div class="strip-card">
+            <h3 class="strip-title">Responsive & Immersive Worlds</h3>
+            <p class="strip-text">Light, sound, and motion shift with people, time, and the environment.</p>
+          </div>
+          <div class="strip-card">
+            <h3 class="strip-title">Your Experience Style</h3>
+            <p class="strip-text">Maze-like discovery, full-body immersion, and outdoor night ecology.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience" id="borderless" data-section>
+      <div class="container exp-grid">
+        <div class="exp-media reveal">
+          <img class="exp-img" alt="teamLab borderless" src="borderless.jpg"/>
+        </div>
+
+        <div class="exp-content reveal">
+          <p class="tag">Tokyo • Azabudai Hills</p>
+          <h2 class="exp-title">teamLab Borderless</h2>
+          <p class="exp-lede">
+            A “museum without a map” where artworks move between rooms, communicate, and sometimes influence each other.
+            You don’t follow a fixed route—you wander, double back, and stumble into unexpected pockets of light and sound.
+          </p>
+
+          <p class="exp-body">
+            Borderless is ideal if you love exploration. The experience feels like a living city at night: passages open into
+            larger chambers, moments overlap, and your own timing changes what you see. It’s a calm kind of awe with minimal
+            signage, maximal atmosphere.
+          </p>
+
+          <ul class="bullets">
+            <li>Best for: wandering + discovery</li>
+            <li>Time feel: choose-your-own pace</li>
+            <li>Vibe: elegant, dreamlike, cinematic</li>
+          </ul>
+
+          <div class="exp-actions">
+            <a class="btn btn-primary" href="https://www.teamlab.art/e/tokyo/" target="_blank" rel="noopener noreferrer">
+              Learn more
+            </a>
+
+            <button class="btn btn-ghost" type="button" data-details="borderless" aria-expanded="false">
+              Show key details
+            </button>
+          </div>
+
+          <div class="details" id="details-borderless" hidden>
+            <div class="details-grid">
+              <div class="details-card">
+                <p class="details-k">What “borderless” means</p>
+                <p class="details-v">Artworks drift beyond rooms, overlap, and respond to each other—like a shared ecosystem.</p>
+              </div>
+              <div class="details-card">
+                <p class="details-k">A good strategy</p>
+                <p class="details-v">Start slow. Let one room “pull” you into the next; don’t try to see everything at once.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience" id="planets" data-section>
+      <div class="container exp-grid reverse">
+        <div class="exp-media reveal">
+          <img class="exp-img" alt="teamLab planets" src="planets.jpg"/>
+        </div>
+
+        <div class="exp-content reveal">
+          <p class="tag">Tokyo • Toyosu</p>
+          <h2 class="exp-title">teamLab Planets TOKYO</h2>
+          <p class="exp-lede">
+            A body-immersive museum where you walk through water and feel environments shift around you. Planets is less
+            “maze” and more “sequence” as you move through large-scale spaces that ask you to slow down and notice your body.
+          </p>
+
+          <p class="exp-body">
+            This is the most tactile of the three: you’ll be barefoot, you’ll step into water, and you’ll experience rooms
+            that blur the line between floor, wall, and light. It’s perfect if you want a focused, high-impact visit
+            especially for iconic moments like the Floating Flower Garden.
+          </p>
+
+          <ol class="bullets">
+            <li>Best for: full-body immersion</li>
+            <li>Time feel: curated journey</li>
+            <li>Vibe: sensory, playful, surreal</li>
+          </ol>
+
+          <div class="exp-actions">
+            <a class="btn btn-primary" href="https://www.teamlab.art/e/planets/" target="_blank" rel="noopener noreferrer">
+              Learn more
+            </a>
+
+            <button class="btn btn-ghost" type="button" data-details="planets" aria-expanded="false">
+              Show key details
+            </button>
+          </div>
+
+          <div class="details" id="details-planets" hidden>
+            <div class="details-grid">
+              <div class="details-card">
+                <p class="details-k">What to wear</p>
+                <p class="details-v">Comfortable clothes you can move in—expect barefoot areas and water up to knee height.</p>
+              </div>
+              <div class="details-card">
+                <p class="details-k">Best mindset</p>
+                <p class="details-v">Treat it like a meditation that occasionally turns into a dream—let your senses lead.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience" id="botanical" data-section>
+      <div class="container exp-grid">
+        <div class="exp-media reveal">
+          <img class="exp-img" alt="teamLab botanical" src="botanical.jpg"/>
+        </div>
+
+        <div class="exp-content reveal">
+          <p class="tag">Osaka • Nagai Botanical Garden</p>
+          <h2 class="exp-title">teamLab Botanical Garden Osaka</h2>
+          <p class="exp-lede">
+            An outdoor nighttime exhibition where artworks use the plants, lake, and ecosystem as a living canvas.
+            Instead of indoor rooms, you move through paths, trees, and open air, watching light ripple across nature.
+          </p>
+
+          <p class="exp-body">
+            This one feels the most “local” and seasonal. Weather, wind, and crowds subtly change the experience, and the
+            garden itself becomes part of the exhibition. If you want something calmer than Tokyo’s intensity, this is the
+            elegant night-walk option.
+          </p>
+
+          <ul class="bullets">
+            <li>Best for: outdoor night strolls</li>
+            <li>Time feel: spacious + breathable</li>
+            <li>Vibe: nature-forward, luminous, quiet</li>
+          </ul>
+
+          <div class="exp-actions">
+            <a class="btn btn-primary" href="https://www.teamlab.art/e/botanicalgarden/" target="_blank" rel="noopener noreferrer">
+              Learn more
+            </a>
+
+            <button class="btn btn-ghost" type="button" data-details="botanical" aria-expanded="false">
+              Show key details
+            </button>
+          </div>
+
+          <div class="details" id="details-botanical" hidden>
+            <div class="details-grid">
+              <div class="details-card">
+                <p class="details-k">Why it’s special</p>
+                <p class="details-v">Nature isn’t a backdrop—it’s the medium. Light “belongs” to the landscape.</p>
+              </div>
+              <div class="details-card">
+                <p class="details-k">Quick tip</p>
+                <p class="details-v">Bring a light jacket and wear shoes you don’t mind walking in for a while.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tickets" id="tickets" data-section>
+      <div class="container reveal">
+        <div class="section-head">
+          <h2 class="section-title">Tickets & pricing (quick comparison)</h2>
+          <p class="section-sub">
+            Prices may vary by date (dynamic pricing). Use this table as a planning snapshot, then confirm on the official ticket pages.
+          </p>
+        </div>
+
+        <div class="table-wrap" role="region" aria-label="Ticket price comparison table" tabindex="0">
+          <table class="table">
+            <thead>
+              <tr>
+                <th scope="col">Experience</th>
+                <th scope="col">Adult</th>
+                <th scope="col">Teen</th>
+                <th scope="col">Child</th>
+                <th scope="col">Disability</th>
+                <th scope="col">Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Borderless (Tokyo)</th>
+                <td>¥3,600+ (dynamic)</td>
+                <td>¥2,800</td>
+                <td>¥1,500</td>
+                <td>¥1,800 (dynamic)</td>
+                <td>On-site purchase may add a surcharge; timed entry.</td>
+              </tr>
+              <tr>
+                <th scope="row">Planets (Tokyo)</th>
+                <td>¥3,800+ (dynamic)</td>
+                <td>¥2,800</td>
+                <td>¥1,500</td>
+                <td>¥1,900 (dynamic)</td>
+                <td>Tickets not sold on-site; barefoot + water areas.</td>
+              </tr>
+              <tr>
+                <th scope="row">Botanical Garden (Osaka)</th>
+                <td>¥1,800</td>
+                <td>—</td>
+                <td>¥500 (ages 6–15)</td>
+                <td>¥900</td>
+                <td>Outdoor night exhibit; on-site purchase may cost more.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout">
+          <h3 class="callout-title">Not sure which one to pick?</h3>
+          <p class="callout-text">
+            Use the selector below—then scroll to the highlighted section.
+          </p>
+
+          <div class="picker" role="group" aria-label="Pick an experience to highlight">
+            <button class="pill" type="button" data-jump="#borderless">I want to wander</button>
+            <button class="pill" type="button" data-jump="#planets">I want full immersion</button>
+            <button class="pill" type="button" data-jump="#botanical">I want an outdoor night walk</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" data-section>
+      <div class="container reveal">
+        <div class="section-head">
+          <h2 class="section-title">Questions? Send yourself a plan.</h2>
+        </div>
+
+        <form class="form" id="questionForm" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required />
+              <p class="hint" data-error-for="name" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+              <p class="hint" data-error-for="email" aria-live="polite"></p>
+            </div>
+
+            <div class="field full">
+              <label for="topic">Topic</label>
+              <select id="topic" name="topic" required>
+                <option value="" selected disabled>Choose one…</option>
+                <option value="Borderless">Borderless planning</option>
+                <option value="Planets">Planets planning</option>
+                <option value="Botanical Garden">Botanical Garden planning</option>
+                <option value="General">General question</option>
+              </select>
+              <p class="hint" data-error-for="topic" aria-live="polite"></p>
+            </div>
+
+            <div class="field full">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Ask anything (best time to go, what to wear, how to choose, etc.)" required></textarea>
+              <p class="hint" data-error-for="message" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Send</button>
+            <button class="btn btn-ghost" type="reset">Reset</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="fineprint">@ 2026 by Gioia Wang</p>
+      <a class="fineprint" href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Back to top" hidden>↑</button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
